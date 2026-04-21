@@ -1,0 +1,24 @@
+# ninja log v5
+0	93	1711729596292091144	CMakeFiles/Igor_Derosas_66474.dir/main.c.o	7f2c4de8ac0b0bee
+0	125	1711729596324963832	CMakeFiles/Igor_Derosas_66474.dir/strutture_funzioni.c.o	8bad986bc38f9ec5
+125	225	1711729596423952596	Igor_Derosas_66474	c66bc9e17572a4da
+0	113	1711729744934976802	CMakeFiles/Igor_Derosas_66474.dir/strutture_funzioni.c.o	8bad986bc38f9ec5
+113	217	1711729745043632287	Igor_Derosas_66474	c66bc9e17572a4da
+0	98	1711729868735061257	CMakeFiles/Igor_Derosas_66474.dir/main.c.o	7f2c4de8ac0b0bee
+1	133	1711729868771267468	CMakeFiles/Igor_Derosas_66474.dir/strutture_funzioni.c.o	8bad986bc38f9ec5
+133	240	1711729868878145863	Igor_Derosas_66474	c66bc9e17572a4da
+0	470	1711742982655178973	CMakeFiles/Igor_Derosas_66474.dir/main.c.o	7f2c4de8ac0b0bee
+1	480	1711742982669797121	CMakeFiles/Igor_Derosas_66474.dir/strutture_funzioni.c.o	8bad986bc38f9ec5
+480	604	1711742982790476859	Igor_Derosas_66474	c66bc9e17572a4da
+1	102	1711743010512446612	CMakeFiles/Igor_Derosas_66474.dir/strutture_funzioni.c.o	8bad986bc38f9ec5
+102	187	1711743010597309021	Igor_Derosas_66474	c66bc9e17572a4da
+0	107	1711744063182764685	CMakeFiles/Igor_Derosas_66474.dir/strutture_funzioni.c.o	8bad986bc38f9ec5
+107	186	1711744063265016327	Igor_Derosas_66474	c66bc9e17572a4da
+0	73	1711744157436532146	CMakeFiles/Igor_Derosas_66474.dir/main.c.o	7f2c4de8ac0b0bee
+73	156	1711744157518168395	Igor_Derosas_66474	c66bc9e17572a4da
+0	80	1711744181664302704	CMakeFiles/Igor_Derosas_66474.dir/main.c.o	7f2c4de8ac0b0bee
+81	162	1711744181743720664	Igor_Derosas_66474	c66bc9e17572a4da
+0	82	1711744207979190358	CMakeFiles/Igor_Derosas_66474.dir/main.c.o	7f2c4de8ac0b0bee
+82	152	1711744208051038806	Igor_Derosas_66474	c66bc9e17572a4da
+0	84	1711744281718077019	CMakeFiles/Igor_Derosas_66474.dir/main.c.o	7f2c4de8ac0b0bee
+84	167	1711744281799775624	Igor_Derosas_66474	c66bc9e17572a4da
